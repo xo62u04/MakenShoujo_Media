@@ -1,0 +1,5 @@
+Use your built-in image generation tool (not code, not SVG, not Python drawing) with the attached images as style references. Generate exactly one image and save it as a PNG at the path given below (relative to the current working directory), at the pixel size stated in the subject (resize if the tool returns another size, keeping the stated aspect ratio; do not crop the object). Do not modify any other file. When done, reply with the saved path and pixel size.
+
+Subject: Window interior fill texture for a dark-fantasy game UI (it sits inside the attached frames). Square 1024x1024 image, completely filled edge to edge — NO magenta, no frame, no border, no object. A seamless tileable material: extremely dark purple-black aged leather / old worn stone surface, subtle fine grain, very low contrast, evenly lit with no vignette, no visible pattern, no bright spots, no cracks that stand out (white text will be placed on top). The left/right and top/bottom edges must tile seamlessly. No text, symbols or watermarks.
+
+Save to: batch2/panel-fill.png
